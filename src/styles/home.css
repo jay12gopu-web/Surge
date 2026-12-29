@@ -1,0 +1,170 @@
+.theme-tile {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid color-mix(in srgb, var(--tone) 20%, #191825);
+  background:
+    radial-gradient(
+      ellipse at 87% -30%,
+      color-mix(in srgb, var(--tone) 30%, transparent),
+      transparent 72%
+    ),
+    linear-gradient(133deg, color-mix(in srgb, var(--tone) 10%, #15141d), #12121c);
+}
+.theme-tile:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(#ffffff28 0.7px, transparent 0.9px);
+  background-size: 10px 10px;
+  opacity: 0.35;
+  z-index: -1;
+  mask-image: linear-gradient(120deg, transparent 27%, #000);
+}
+.section {
+  margin: 28px 0 15px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+}
+.page > .section:first-child {
+  margin-top: 0;
+}
+.section h2,
+.section > a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.section h2 svg {
+  width: 21px;
+  height: 21px;
+  stroke-width: 2;
+}
+.section > a {
+  color: var(--purple);
+  font-size: 0.9rem;
+  font-weight: 550;
+  gap: 3px;
+}
+.section > a:hover {
+  color: white;
+}
+.theme-picker button {
+  color: color-mix(in srgb, var(--tone), #fff 31%);
+}
+.theme-picker button {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: color-mix(in srgb, var(--tone) 18%, transparent);
+  border: 1px solid color-mix(in srgb, var(--tone) 18%, transparent);
+}
+.live-flag {
+  font-size: 0.78rem;
+  background: #a02550;
+  color: white;
+  padding: 5px 8px;
+  border-radius: 6px;
+  font-weight: 680;
+}
+.profile-band {
+  height: 188px;
+  border-radius: 17px 17px 0 0;
+  background:
+    radial-gradient(ellipse at top right, var(--tone), transparent),
+    color-mix(in srgb, var(--tone) 25%, #101017);
+}
+.profile-band:before {
+  background: repeating-radial-gradient(ellipse at 80% 150%, #fff6 0, transparent 1px 12px);
+}
+.profile-body {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  padding: 0 24px 23px;
+  border-radius: 0 0 17px 17px;
+}
+.profile-body .split {
+  align-items: flex-end;
+}
+.profile-body .split > .avatar {
+  margin-top: -42px;
+  outline: 5px solid var(--panel);
+}
+.profile-body h2 {
+  margin: 18px 0 5px;
+}
+.profile-body p {
+  margin-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+.tags,
+.safety,
+.emoji-grid,
+.theme-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.tags > span {
+  padding: 5px 11px;
+  border: 1px solid var(--border2);
+  border-radius: 999px;
+  background: var(--hover);
+  font-size: 0.86rem;
+}
+.safety {
+  margin-top: 16px;
+  gap: 15px;
+}
+.safety button {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+.safety button:hover {
+  color: var(--purple);
+}
+.tags .mark {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+}
+.tags .mark svg {
+  width: 17px;
+  height: 17px;
+}
+.mini-profile .profile-band {
+  height: 95px;
+}
+.mini-profile .profile-body {
+  border: none;
+  padding: 0 17px 18px;
+}
+.mini-profile .split > .avatar {
+  margin-top: -22px;
+}
+.mini-profile .split .row {
+  gap: 3px;
+}
+.mini-profile .primary {
+  min-height: 31px;
+  padding: 7px 10px;
+}
+.theme-picker {
+  gap: 7px;
+}
+.theme-picker button[aria-pressed='true'] {
+  outline: 2px solid var(--tone);
+  outline-offset: 1px;
+}
+.theme-picker button:hover {
+  transform: scale(1.06);
+}
